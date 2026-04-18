@@ -17,6 +17,8 @@ The fusion of 10 RGB-D frames at 1 cm resolution produces:
 
 Both files can be opened in **[MeshLab](https://www.meshlab.net/)** (free) for interactive 3D viewing.
 
+![TSDF Fusion Result — Wall-E mesh reconstructed from 10 RGB-D frames](supplemental/preview.png)
+
 ---
 
 ## Project Architecture
